@@ -1,0 +1,12 @@
+C:\Users\JDark\source\repos\Metric Application\Metric Application\bin\Debug\Metric Application.exe.config
+C:\Users\JDark\source\repos\Metric Application\Metric Application\bin\Debug\Metric Application.exe
+C:\Users\JDark\source\repos\Metric Application\Metric Application\bin\Debug\Metric Application.pdb
+C:\Users\JDark\source\repos\Metric Application\Metric Application\bin\Debug\Metric Application.xml
+C:\Users\JDark\source\repos\Metric Application\Metric Application\obj\Debug\Metric Application.vbproj.AssemblyReference.cache
+C:\Users\JDark\source\repos\Metric Application\Metric Application\obj\Debug\Metric_Application.MetricApp.resources
+C:\Users\JDark\source\repos\Metric Application\Metric Application\obj\Debug\Metric_Application.Resources.resources
+C:\Users\JDark\source\repos\Metric Application\Metric Application\obj\Debug\Metric Application.vbproj.GenerateResource.cache
+C:\Users\JDark\source\repos\Metric Application\Metric Application\obj\Debug\Metric Application.vbproj.CoreCompileInputs.cache
+C:\Users\JDark\source\repos\Metric Application\Metric Application\obj\Debug\Metric Application.exe
+C:\Users\JDark\source\repos\Metric Application\Metric Application\obj\Debug\Metric Application.xml
+C:\Users\JDark\source\repos\Metric Application\Metric Application\obj\Debug\Metric Application.pdb
